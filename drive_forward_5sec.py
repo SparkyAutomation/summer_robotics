@@ -4,6 +4,7 @@ from sparkybotmini import SparkyBotMini
 
 robot = SparkyBotMini(port="/dev/ttyUSB0")
 
+# when the robot is connected, move forward
 if robot.connect():
     robot.set_motor(50, 50, 50, 50)
     time.sleep(5)
